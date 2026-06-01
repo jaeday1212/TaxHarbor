@@ -83,7 +83,7 @@ For a deep dive, see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ```powershell
 # clone
-git clone https://github.com/jaeday1212/TaxHarbor.git
+git clone https://github.com/jaydentillery/TaxHarbor.git
 cd TaxHarbor
 
 # create a venv

@@ -67,9 +67,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/jaeday1212/TaxHarbor"
-Repository = "https://github.com/jaeday1212/TaxHarbor"
-Issues = "https://github.com/jaeday1212/TaxHarbor/issues"
+Homepage = "https://github.com/jaydentillery/TaxHarbor"
+Repository = "https://github.com/jaydentillery/TaxHarbor"
+Issues = "https://github.com/jaydentillery/TaxHarbor/issues"
 
 [project.scripts]
 taxharbor = "src.v3_0_app_cli:main"
