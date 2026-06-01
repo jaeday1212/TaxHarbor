@@ -1,0 +1,84 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taxharbor"
+version = "0.1.0"
+description = "A safe harbor for hard tax questions: a private, IRS-grounded local AI assistant for immigrants and Americans."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Jayden Tillery" },
+    { name = "Bilal Channa" },
+    { name = "Will Hopman" },
+]
+maintainers = [
+    { name = "Jayden Tillery" },
+    { name = "Bilal Channa" },
+]
+keywords = [
+    "tax",
+    "irs",
+    "rag",
+    "llm",
+    "ollama",
+    "faiss",
+    "immigration",
+    "f-1",
+    "1040",
+    "1040-nr",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "ollama>=0.3.0",
+    "sentence-transformers>=3.0.0",
+    "faiss-cpu>=1.8.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.4.0",
+    "jsonschema>=4.22.0",
+    "dash>=2.17.0",
+    "plotly>=5.22.0",
+    "streamlit>=1.36.0",
+    "pymupdf>=1.24.0",
+    "requests>=2.32.0",
+    "pyyaml>=6.0.0",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.5.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/jaeday1212/TaxHarbor"
+Repository = "https://github.com/jaeday1212/TaxHarbor"
+Issues = "https://github.com/jaeday1212/TaxHarbor/issues"
+
+[project.scripts]
+taxharbor = "src.v3_0_app_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+exclude = ["data*", "logs*", "evaluation*", "Presentation*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

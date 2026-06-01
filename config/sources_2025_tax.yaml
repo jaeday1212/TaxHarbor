@@ -1,0 +1,405 @@
+sources:
+  - doc_id: irs_2025_form_1040
+    slug: form-1040
+    title: "Form 1040, U.S. Individual Income Tax Return"
+    product_number: "Form 1040"
+    document_type: "form"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-instructions-and-publications?find=form+1040&page=0"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/f1040.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-02"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_instruction_1040
+    slug: instruction-1040
+    title: "Instructions for Form 1040 (and Form 1040-SR)"
+    product_number: "Instruction 1040"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-instructions-and-publications?find=form+1040&page=0"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i1040gi.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-02-27"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_publication_17
+    slug: publication-17
+    title: "Publication 17, Your Federal Income Tax (For Individuals)"
+    product_number: "Publication 17"
+    document_type: "publication"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-instructions-and-publications"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/p17.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-02-04"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_1
+    slug: schedule-1
+    title: "Schedule 1 (Form 1040), Additional Income and Adjustments to Income"
+    product_number: "Schedule 1 (Form 1040)"
+    document_type: "form"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-instructions-and-publications"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/f1040s1.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-02"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_a_instruction
+    slug: schedule-a-instruction
+    title: "Instructions for Schedule A (Form 1040), Itemized Deductions"
+    product_number: "Instruction 1040 (Schedule A)"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i1040sca.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-02-01"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_c_instruction
+    slug: schedule-c-instruction
+    title: "Instructions for Schedule C (Form 1040), Profit or Loss From Business"
+    product_number: "Instruction 1040 (Schedule C)"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-02-01"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_se_instruction
+    slug: schedule-se-instruction
+    title: "Instructions for Schedule SE (Form 1040), Self-Employment Tax"
+    product_number: "Instruction 1040 (Schedule SE)"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i1040sse.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-02-01"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_d_instruction
+    slug: schedule-d-instruction
+    title: "Instructions for Schedule D (Form 1040), Capital Gains and Losses"
+    product_number: "Instruction 1040 (Schedule D)"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i1040sd.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-02-01"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_2441_instruction
+    slug: form-2441-instruction
+    title: "Instructions for Form 2441, Child and Dependent Care Expenses"
+    product_number: "Instruction 2441"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i2441.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-15"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_8863_instruction
+    slug: form-8863-instruction
+    title: "Instructions for Form 8863, Education Credits"
+    product_number: "Instruction 8863"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i8863.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-20"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_8889_instruction
+    slug: form-8889-instruction
+    title: "Instructions for Form 8889, Health Savings Accounts (HSAs)"
+    product_number: "Instruction 8889"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i8889.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-18"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_5695_instruction
+    slug: form-5695-instruction
+    title: "Instructions for Form 5695, Residential Energy Credits"
+    product_number: "Instruction 5695"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i5695.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-25"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_8812_instruction
+    slug: schedule-8812-instruction
+    title: "Instructions for Schedule 8812 (Form 1040), Credits for Qualifying Children and Other Dependents"
+    product_number: "Instruction 1040 (Schedule 8812)"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions/i1040s8"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i1040s8.pdf"
+    revision_date_label: "2025"
+    posted_date: "2025"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_b_instruction
+    slug: schedule-b-instruction
+    title: "Instructions for Schedule B (Form 1040), Interest and Ordinary Dividends"
+    product_number: "Instruction 1040 (Schedule B)"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i1040sb.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-30"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_8962_instruction
+    slug: form-8962-instruction
+    title: "Instructions for Form 8962, Premium Tax Credit"
+    product_number: "Instruction 8962"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i8962.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-22"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_2
+    slug: schedule-2
+    title: "Schedule 2 (Form 1040), Additional Taxes"
+    product_number: "Schedule 2 (Form 1040)"
+    document_type: "form"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-instructions-and-publications"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/f1040s2.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-02"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_3
+    slug: schedule-3
+    title: "Schedule 3 (Form 1040), Additional Credits and Payments"
+    product_number: "Schedule 3 (Form 1040)"
+    document_type: "form"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-instructions-and-publications"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/f1040s3.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-02"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_4684_instruction
+    slug: form-4684-instruction
+    title: "Instructions for Form 4684, Casualties and Thefts"
+    product_number: "Instruction 4684"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i4684.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-20"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_6251_instruction
+    slug: form-6251-instruction
+    title: "Instructions for Form 6251, Alternative Minimum Tax"
+    product_number: "Instruction 6251"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i6251.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-18"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_8949_instruction
+    slug: form-8949-instruction
+    title: "Instructions for Form 8949, Sales and Other Dispositions of Capital Assets"
+    product_number: "Instruction 8949"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i8949.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-22"
+    is_primary_authority: true
+  - doc_id: irs_2025_publication_519
+    slug: publication-519
+    title: "Publication 519, U.S. Tax Guide for Aliens"
+    product_number: "Publication 519"
+    document_type: "publication"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/publications/p519"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/p519.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-02-20"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_1040nr
+    slug: form-1040nr
+    title: "Form 1040-NR, U.S. Nonresident Alien Income Tax Return"
+    product_number: "Form 1040-NR"
+    document_type: "form"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-pubs/about-form-1040-nr"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/f1040nr.pdf"
+    revision_date_label: "2025"
+    posted_date: "2025-09-08"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_instruction_1040nr
+    slug: instruction-1040nr
+    title: "Instructions for Form 1040-NR, U.S. Nonresident Alien Income Tax Return"
+    product_number: "Instruction 1040-NR"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/instructions/i1040nr"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i1040nr.pdf"
+    revision_date_label: "2025"
+    posted_date: "2026-01-29"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_oi_1040nr
+    slug: schedule-oi-1040nr
+    title: "Schedule OI (Form 1040-NR), Other Information"
+    product_number: "Schedule OI (Form 1040-NR)"
+    document_type: "form"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-pubs/about-form-1040-nr"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/f1040nro.pdf"
+    revision_date_label: "2025"
+    posted_date: "2025-04-17"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_a_1040nr
+    slug: schedule-a-1040nr
+    title: "Schedule A (Form 1040-NR), Itemized Deductions"
+    product_number: "Schedule A (Form 1040-NR)"
+    document_type: "form"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-pubs/about-form-1040-nr"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/f1040nra.pdf"
+    revision_date_label: "2025"
+    posted_date: "2025-12-19"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_schedule_nec_1040nr
+    slug: schedule-nec-1040nr
+    title: "Schedule NEC (Form 1040-NR), Tax on Income Not Effectively Connected With a U.S. Trade or Business"
+    product_number: "Schedule NEC (Form 1040-NR)"
+    document_type: "form"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-pubs/about-form-1040-nr"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/f1040nrn.pdf"
+    revision_date_label: "2025"
+    posted_date: "2025-04-16"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_8233
+    slug: form-8233
+    title: "Form 8233, Exemption From Withholding on Compensation for Independent and Certain Dependent Personal Services of a Nonresident Alien Individual"
+    product_number: "Form 8233"
+    document_type: "form"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-pubs/about-form-8233"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/f8233.pdf"
+    revision_date_label: "Rev. September 2018"
+    posted_date: "2018-09-01"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_instruction_8233
+    slug: instruction-8233
+    title: "Instructions for Form 8233, Exemption From Withholding"
+    product_number: "Instruction 8233"
+    document_type: "instructions"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-pubs/about-form-8233"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/i8233.pdf"
+    revision_date_label: "Rev. December 2025"
+    posted_date: "2025-12-01"
+    is_primary_authority: true
+
+  - doc_id: irs_2025_form_8843
+    slug: form-8843
+    title: "Form 8843, Statement for Exempt Individuals and Individuals With a Medical Condition"
+    product_number: "Form 8843"
+    document_type: "form"
+    tax_year: 2025
+    publisher: "Internal Revenue Service"
+    author: "Internal Revenue Service"
+    source_page_url: "https://www.irs.gov/forms-pubs/about-form-8843"
+    source_file_url: "https://www.irs.gov/pub/irs-pdf/f8843.pdf"
+    revision_date_label: "2025"
+    posted_date: "2025-06-05"
+    is_primary_authority: true

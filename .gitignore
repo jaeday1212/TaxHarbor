@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.whl
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# uv / poetry / pip-tools caches
+.uv/
+.cache/
+poetry.lock.bak
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Project: heavy generated artifacts (reproducible via scripts)
+data/raw/
+data/normalized/
+data/chunks/
+data/index/
+logs/
+*.faiss
+*.jsonl.gz
+
+# Project: class-deliverable artifacts (kept local, not part of public repo)
+Presentation/
+
+# Project: keep small reference inputs
+!data/manifests/
+!config/
+
+# Local secrets
+.env
+.env.local
+*.key
+*.pem
+secrets.yaml
+secrets.json
+
+# OS / misc
+*.log
+*.tmp
+*.bak
+*~

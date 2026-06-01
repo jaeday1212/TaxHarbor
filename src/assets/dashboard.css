@@ -1,0 +1,247 @@
+/* =========================================================================
+   F1TaxPrepAI Dashboard - matches Streamlit chat theme.
+   Sourced from src/ui/assets/theme.css color tokens.
+   ========================================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root {
+    --bg:           #ffffff;
+    --surface:      #ffffff;
+    --surface-2:    #f7f7f8;
+    --border:       #e5e5e5;
+    --text:         #171717;
+    --text-soft:    #525252;
+    --text-mute:    #737373;
+    --primary:      #ea580c;
+    --primary-hi:   #c2410c;
+    --primary-soft: rgba(234, 88, 12, 0.10);
+    --primary-edge: rgba(234, 88, 12, 0.35);
+    --success:      #10b981;
+    --danger:       #ef4444;
+    --shadow:       0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.03);
+    --radius:       14px;
+    --radius-sm:    10px;
+    --font:         'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --display:      'Space Grotesk', 'Inter', -apple-system, sans-serif;
+}
+
+html, body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.dash-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 36px 44px 80px 44px;
+}
+
+/* ---------- Header ---------- */
+.dash-header {
+    margin-bottom: 28px;
+}
+.dash-header-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.dash-header h1 {
+    font-family: var(--display);
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0 0 10px 0;
+    color: var(--text);
+    border-bottom: 3px solid var(--primary);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+.dash-header .subtitle {
+    color: var(--text-mute);
+    font-size: 0.95rem;
+    margin: 4px 0 0 0;
+}
+.dash-header .subtitle .pill {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* ---------- Theme toggle (Light / Dark) ---------- */
+.theme-toggle {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--surface-2);
+    margin-bottom: 12px;
+}
+.theme-btn {
+    appearance: none;
+    background: transparent;
+    border: 0;
+    color: var(--text-mute);
+    font-family: var(--font);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 7px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 120ms ease, color 120ms ease;
+}
+.theme-btn:hover {
+    color: var(--text);
+}
+.dash-page:not(.dark) #light-btn,
+.dash-page.dark #dark-btn {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+/* ---------- Section heading ---------- */
+.section-head {
+    font-family: var(--display);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text);
+    margin: 36px 0 14px 0;
+    padding-left: 12px;
+    border-left: 3px solid var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+/* ---------- KPI cards ---------- */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 14px;
+    margin-bottom: 8px;
+}
+.kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--primary);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+    transition: transform 120ms ease, box-shadow 120ms ease;
+}
+.kpi-card:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px -10px rgba(0,0,0,0.12);
+}
+.kpi-label {
+    font-size: 0.7rem;
+    color: var(--text-mute);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+}
+.kpi-value {
+    font-family: var(--display);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-top: 6px;
+    line-height: 1.1;
+}
+
+/* ---------- Chart cards ---------- */
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+.chart-grid.full {
+    grid-template-columns: 1fr;
+}
+.chart-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 8px 10px 10px 10px;
+    box-shadow: var(--shadow);
+}
+
+@media (max-width: 900px) {
+    .chart-grid { grid-template-columns: 1fr; }
+    .dash-page { padding: 24px 18px 60px 18px; }
+}
+
+/* ---------- Tables (dash_table) ---------- */
+.dash-table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 6px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+.dash-table-container .dash-spreadsheet-container {
+    border-radius: var(--radius-sm) !important;
+}
+.dash-spreadsheet-inner table {
+    font-family: var(--font) !important;
+}
+
+/* ---------- Footer ---------- */
+.dash-footer {
+    margin-top: 44px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    color: var(--text-mute);
+    font-size: 0.8rem;
+    text-align: center;
+}
+.dash-footer .pill {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+
+/* =========================================================================
+   DARK MODE - applied when '.dash-page' has the 'dark' class.
+   Mirrors the Streamlit chat dark palette in src/ui/theme.py.
+   Plotly chart cards stay on a light surface so chart text/colors stay
+   readable without re-rendering figures server-side.
+   ========================================================================= */
+.dash-page.dark {
+    --bg:           #0a0a0a;
+    --surface:      #141414;
+    --surface-2:    #1c1c1c;
+    --border:       #262626;
+    --text:         #f5f5f5;
+    --text-soft:    #d1d5db;
+    --text-mute:    #9ca3af;
+    --shadow:       0 1px 3px rgba(0,0,0,0.5), 0 6px 18px -10px rgba(0,0,0,0.6);
+    background: var(--bg);
+    color: var(--text);
+}
+.dash-page.dark .kpi-card,
+.dash-page.dark .dash-table-wrap {
+    background: var(--surface);
+}
+.dash-page.dark .chart-card {
+    /* Keep chart cards bright in dark mode so the (light-themed) plotly
+       figures inside them stay legible without server-side re-render. */
+    background: #ffffff;
+    border-color: #e5e5e5;
+}
+.dash-page.dark .dash-footer {
+    color: var(--text-mute);
+}
+
+/* Make the page itself dark, not just the wrapper. */
+body:has(.dash-page.dark) {
+    background: #0a0a0a;
+}
